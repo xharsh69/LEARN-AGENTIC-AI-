@@ -1,0 +1,59 @@
+# ==========================================
+# MODERN AGENTIC AI PROJECT - REQUIREMENTS
+# ==========================================
+
+# 1. LangChain & Agent Orchestration
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+langgraph-checkpoint-postgres
+langchain-groq
+langchain-ollama
+langchain-openai
+langchain-tavily
+
+# 2. MCP - Model Context Protocol
+mcp
+langchain-mcp-adapters
+
+# 3. LLM APIs & Environment
+python-dotenv
+pydantic
+pydantic-settings
+httpx
+requests
+tenacity
+
+# 4. Search & Web Research
+tavily-python
+ddgs
+beautifulsoup4
+
+# 5. RAG & Vector Databases
+faiss-cpu
+chromadb
+pypdf
+
+# 6. Embeddings & Retrieval
+rank-bm25
+
+# 7. Backend & API Development
+fastapi
+uvicorn[standard]
+python-multipart
+
+# 8. Database & Persistent Memory
+sqlalchemy
+alembic
+psycopg[binary,pool]
+
+# 9. Observability & Agent Evaluation
+langsmith
+
+# 10. Testing & Code Quality
+pytest
+pytest-asyncio
+ruff
+
